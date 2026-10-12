@@ -11,12 +11,6 @@
 **Workflow:** VSCodium, Obsidian  
 **Creative:** Blender, Photoshop, InDesign, After Effects, Pure Data, TouchDesigner 
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,py,html,css,js,raspberrypi,arduino,mysql,github,linux,vscodium,obsidian,blender,ps,ae" />
-  </a>
-</p>
-
 ## 🧪 Currently Working On
 🌿 Environmental Sensor System — Arduino + Raspberry Pi system collecting environmental data and processing it in C++  
 🧮 Systems & C++ — improving my understanding of algorithms, data structures, networking, and low-level programming  
